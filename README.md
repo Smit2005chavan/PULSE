@@ -28,7 +28,7 @@ PULSE is a Python and Streamlit portfolio tracker and analysis dashboard. It bri
 
 ### Requirements
 
-- Python 3.10 or newer (see [engineering review notes](./REVIEW_NOTES.md) for compatibility validation still to be completed)
+- Python (the supported version range is still being validated; see [engineering review notes](./REVIEW_NOTES.md))
 - Dependencies listed in `requirements.txt`
 - A broker holdings export compatible with the parser
 - Internet access for market-data refreshes
