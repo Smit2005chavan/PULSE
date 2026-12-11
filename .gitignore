@@ -1,8 +1,32 @@
-# local data and secrets
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local portfolio data and databases
 data/
 *.db
+*.sqlite
+*.sqlite3
 *.xls
 *.xlsx
-.env
-__pycache__/
-*.pyc
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
