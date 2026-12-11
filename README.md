@@ -28,7 +28,7 @@ PULSE is a Python and Streamlit portfolio tracker and analysis dashboard. It bri
 
 ### Requirements
 
-- Python 3.10 or newer
+- Python 3.10 or newer (see [engineering review notes](./REVIEW_NOTES.md) for compatibility validation still to be completed)
 - Dependencies listed in `requirements.txt`
 - A broker holdings export compatible with the parser
 - Internet access for market-data refreshes
@@ -83,9 +83,9 @@ On Windows, `daily.bat` can refresh prices, send the digest, and open the dashbo
 ### Optional Telegram notifications
 
 1. Create a bot using [@BotFather](https://t.me/BotFather).
-2. Configure `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_IDS` in your local environment.
+2. Configure `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_IDS` as environment variables.
 3. Use `python alerts.py --get-chat-id` if you need help retrieving your chat ID.
-4. Keep credentials in an untracked local `.env` file or environment variables.
+4. The repository includes [.env.example](./.env.example) as a variable-name reference. The current setup uses environment variables; a local `.env` file is not automatically loaded by the application.
 
 **Never commit bot tokens, chat IDs, broker exports, account identifiers, or local databases.**
 
@@ -93,7 +93,7 @@ On Windows, `daily.bat` can refresh prices, send the digest, and open the dashbo
 
 - Keep personal holdings exports, databases, and credentials on your own machine.
 - Do not upload real portfolio statements to public issues or discussions.
-- Keep `.env` and other secrets out of version control.
+- Keep real `.env` files and secrets out of version control.
 - Review third-party provider terms and privacy implications before enabling external services.
 
 ## Limitations and responsible use
@@ -108,11 +108,13 @@ On Windows, `daily.bat` can refresh prices, send the digest, and open the dashbo
 
 ## Tech stack
 
-**Python** · **Streamlit** · **Pandas** · **SciPy** · **Plotly** · **SQLite** · **yfinance** · **Telegram Bot API**
+**Python** · **Streamlit** · **Pandas** · **NumPy** · **SciPy** · **Plotly** · **SQLite** · **yfinance** · **Telegram Bot API**
 
 ## Documentation
 
 - [Setup guide](./SETUP_GUIDE.md)
+- [Engineering review notes](./REVIEW_NOTES.md)
+- [MIT License](./LICENSE)
 - [Repository source](https://github.com/Smit2005chavan/PULSE)
 
 ## Contributing
